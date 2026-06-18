@@ -1,0 +1,24 @@
+# Obsidian per-device UI state — differs per device, causes sync conflicts
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# OS cruft
+.DS_Store
+.trash/
+
+# Large archived originals — kept locally on desktop, not synced (content already lives in notes).
+# These bloat the repo and break mobile (isomorphic-git) clones.
+_archive/**/*.pdf
+_archive/**/*.pptx
+_archive/**/*.ppt
+_archive/**/*.docx
+_archive/**/*.xlsx
+_archive/**/*.png
+_archive/**/*.jpg
+_archive/**/*.jpeg
+# also keep raw binary drops out of the inbox sync
+_inbox/*.pdf
+_inbox/*.pptx
+_inbox/*.docx
+_inbox/*.xlsx

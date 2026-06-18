@@ -1,0 +1,27 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    { "query": "path:\"📚 Library\"", "color": { "a": 1, "rgb": 4885247 } },
+    { "query": "path:\"✍️ Workbench\"", "color": { "a": 1, "rgb": 5025616 } },
+    { "query": "path:\"🗺️ Maps\"", "color": { "a": 1, "rgb": 10250974 } },
+    { "query": "path:\"🚀 Projects\"", "color": { "a": 1, "rgb": 16751616 } }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0.2,
+  "nodeSizeMultiplier": 1.053203125,
+  "lineSizeMultiplier": 1.09063368055556,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 1.0099744692026371,
+  "close": true
+}
